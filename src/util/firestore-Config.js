@@ -1,9 +1,9 @@
 
 import { initializeApp } from "firebase/app";
-
+const api = import.meta.env.VITE_FIREBASE_API_KEY
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAbsEFluBar53qNQJjmkHRi5aiQdrbkESo",
+  apiKey: api,
   authDomain: "hasoorkamao-1f21b.firebaseapp.com",
   projectId: "hasoorkamao-1f21b",
   storageBucket: "hasoorkamao-1f21b.firebasestorage.app",
